@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="TaxiGo">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>TaxiGo</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Firebase SDKs (REQUIRED for web) -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+  <!-- Initialize Firebase BEFORE Flutter loads -->
+  <script>
+    // Firebase config from your project
+    const firebaseConfig = {
+      apiKey: "AIzaSyCv3U9XKtrsztlVrNYx_SWRG4pYm56OsF4",
+      authDomain: "taxi-booking-app-5f1ad.firebaseapp.com",
+      projectId: "taxi-booking-app-5f1ad",
+      storageBucket: "taxi-booking-app-5f1ad.firebasestorage.app",
+      messagingSenderId: "899701037271",
+      appId: "1:899701037271:web:b5d8ae5036ead7b598f892",
+      measurementId: "G-VKVX60R3K2"
+    };
+
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+  </script>
+</head>
+<body>
+  <!-- Flutter Web Bootstrap -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

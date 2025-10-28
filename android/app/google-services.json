@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "899701037271",
+    "project_id": "taxi-booking-app-5f1ad",
+    "storage_bucket": "taxi-booking-app-5f1ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899701037271:android:276e374bb53e5cf798f892",
+        "android_client_info": {
+          "package_name": "com.example.taxi_booking_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB38cj8SXsa6XOtwYnEQgkbGYPhydtwZ8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
